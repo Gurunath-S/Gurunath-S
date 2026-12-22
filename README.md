@@ -1,11 +1,7 @@
-Hi there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="40">
+hey, i'm guru <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="24" align="absmiddle">.
 
-I'm **[Guru](https://gurunath.vercel.app)**, a Full Stack engineer from India.
+i build full stack apps with typescript, next.js, python, and a bunch of other stuff some you've heard of, some you probably haven't. mostly turning real world mess into clean folders and working apis.
 
-I currently work as a **Full Stack Developer**, building web and mobile applications, backend systems, dashboards, and business applications. I mainly work with **React, Node.js, Express, databases, Prisma, and modern JavaScript technologies**.
+by day i work on production apps across event managements and streaming platform. after hours i'm usually in my side project garage building quant finance tools, mobile apps, and contributing to open source projects or spinning up an app for whatever little problem annoyed me that week.
 
-I'm also exploring **AI engineering, AI-powered applications, automation, and building intelligent features into real-world products**.
-
-I enjoy turning ideas into working products, learning by building, and experimenting with new technologies.
-
-📧 **[guruthedev20@gmail.com](mailto:guruthedev20@gmail.com)**
+apart from work, preparing to work is the main thing happening now. other than that, trekking, swimming, and running are old habits i'm getting back into.
